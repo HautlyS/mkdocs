@@ -90,13 +90,9 @@ mkdocs, version 1.2.0 from /usr/local/lib/python3.8/site-packages/mkdocs (Python
 > python -m mkdocs
 > ```
 >
-> For a more permanent solution, you may need to edit your `PATH` environment
-> variable to include the `Scripts` directory of your Python installation.
-> Recent versions of Python include a script to do this for you. Navigate to
-> your Python installation directory (for example `C:\Python38\`), open the
-> `Tools`, then `Scripts` folder, and run the `win_add2path.py` file by double
-> clicking on it. Alternatively, you can download the [script][a2p] and run it
-> (`python win_add2path.py`).
+> To run `mkdocs` without `python -m`, add the `Scripts` directory for the
+> Python installation where you installed MkDocs to your Windows user `PATH`.
+> Open a new terminal so it picks up the change.
 
 [Python]: https://www.python.org/
 [python.org]: https://www.python.org/downloads/
@@ -104,4 +100,3 @@ mkdocs, version 1.2.0 from /usr/local/lib/python3.8/site-packages/mkdocs (Python
 [get-pip.py]: https://bootstrap.pypa.io/get-pip.py
 [click-man]: https://github.com/click-contrib/click-man
 [click-man documentation]: https://github.com/click-contrib/click-man#automatic-man-page-installation-with-setuptools-and-pip
-[a2p]: https://github.com/python/cpython/blob/master/Tools/scripts/win_add2path.py
